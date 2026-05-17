@@ -1,0 +1,2 @@
+Este programa en Python solicita una etiqueta de rastreo, valida que no esté vacía y utiliza slicing junto con los métodos `find()` y `rfind()` para extraer la categoría ubicada entre guiones. Además, evalúa los últimos dos caracteres de la etiqueta para determinar si corresponde a una **Ruta Local** (`SV`) o una **Ruta Internacional**, mostrando finalmente la categoría y el tipo de ruta detectado.
+
