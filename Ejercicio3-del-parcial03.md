@@ -1,0 +1,1 @@
+Este programa en Python solicita cinco temperaturas al usuario, las guarda en una lista y luego las evalúa con match-case. Si la temperatura es 0, muestra una alerta de congelación; si es 100, una alerta de ebullición; y cualquier otro valor se considera un estado normal. El código utiliza listas, ciclos for, input() y la estructura match-case de Python 3.10.
